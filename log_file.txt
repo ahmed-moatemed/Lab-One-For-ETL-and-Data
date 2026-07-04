@@ -1,0 +1,8 @@
+2026-Jul-04-06:04:48,ETL Will Start
+2026-Jul-04-06:04:48,Extract Will Start
+2026-Jul-04-06:04:48,Extract Ended
+2026-Jul-04-06:04:48,Transform Will Start
+2026-Jul-04-06:04:48,Transform Ended
+2026-Jul-04-06:04:48,Load Will Start
+2026-Jul-04-06:04:48,Load Ended
+2026-Jul-04-06:04:48,ETL Ended
